@@ -35,7 +35,7 @@ vendor performance, sales trends, inventory and procurement.
 - Sales-to-Purchase Ratio
 
 ## Project File
-- Vendor_Performance_Analysis_FIXED (2).ipynb
+[View Jupyter Notebook](./Vendor_Performance_Analysis.ipynb)
 
 ## Business Objective
 Identify high-performing vendors and support
